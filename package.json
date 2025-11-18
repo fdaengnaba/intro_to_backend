@@ -1,0 +1,23 @@
+{
+  "name": "intro_to_backend",
+  "version": "1.0.0",
+  "description": "I'm following tutorial introduction to backend from freecodecamp, By Shivani(shoutout to her).",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fdaengnaba/intro_to_backend.git"
+  },
+  "author": "fdaengnaba",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/fdaengnaba/intro_to_backend/issues"
+  },
+  "homepage": "https://github.com/fdaengnaba/intro_to_backend#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
